@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "versionCode": 2000,
+  "versionName": "0.2.0",
+  "minSdk": 26,
+  "notes": "• Check for and install new versions from the Connect page\n• See the installed and the new version side by side\n• Your progress and key colors are kept",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/keypath-v0.2.0/keypath-arm64-v8a.apk.enc",
+      "size": 11110510,
+      "sha256": "994df50c9b6ac77c2769ecd9e728362ff97725f50333bd3f42de6db71d066842",
+      "encryption": "ANDAPK1",
+      "apk": {
+        "size": 11110310,
+        "sha256": "f4effcbbbced7e45cc5a79be094e51a3a6e0c8718bbefecbfc1de37fee356bda"
+      }
+    }
+  }
+}
