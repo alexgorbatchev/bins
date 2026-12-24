@@ -1,18 +1,31 @@
 {
   "schema": 1,
-  "versionCode": 2000,
-  "versionName": "0.2.0",
+  "versionCode": 2001,
+  "versionName": "0.2.1",
   "minSdk": 26,
-  "notes": "• Check for and install new versions from the Connect page\n• See the installed and the new version side by side\n• Your progress and key colors are kept",
+  "notes": "• What a new version changes now always comes with the offer to update, as a clean list.\n• Lessons and your progress are as they were in 0.2.0.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/keypath-v0.2.0/keypath-arm64-v8a.apk.enc",
-      "size": 11110510,
-      "sha256": "994df50c9b6ac77c2769ecd9e728362ff97725f50333bd3f42de6db71d066842",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/keypath-v0.2.1/keypath-arm64-v8a.apk.enc",
+      "size": 11114606,
+      "sha256": "d58dccbdbbf8cdc4d28ef7945f3d703b7d4d763e7bc90cd3451b66fc87225b1c",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 11110310,
-        "sha256": "f4effcbbbced7e45cc5a79be094e51a3a6e0c8718bbefecbfc1de37fee356bda"
+        "size": 11114406,
+        "sha256": "fd6c922d37ca78cce06f902a55a895edc53bd34c95a38bb8044ab07a4b3d7dd3"
+      },
+      "patches": {
+        "base": "apk",
+        "size": 11114406,
+        "sha256": "fd6c922d37ca78cce06f902a55a895edc53bd34c95a38bb8044ab07a4b3d7dd3",
+        "from": {
+          "2000": {
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/keypath-v0.2.1/keypath-arm64-v8a-from-2000.patch.enc",
+            "size": 9388214,
+            "sha256": "e44780507c48c7147071fd0dcb274e12ff53b2caac59e8a72ec6b877a591dd49",
+            "encryption": "ANDAPK1"
+          }
+        }
       }
     }
   }
