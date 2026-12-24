@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "versionCode": 501,
+  "versionName": "0.5.1",
+  "minSdk": 26,
+  "notes": "• Check for and install new versions from the settings\n• See the installed and the available version side by side",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/labwatch-v0.5.1/labwatch-arm64-v8a.apk.enc",
+      "size": 13398924,
+      "sha256": "b9d2b5ad16ab8a9e1ec420dacea69c5ecaecebcbf39b49735a43ce60597038c6",
+      "encryption": "ANDAPK1",
+      "apk": {
+        "size": 13398692,
+        "sha256": "ca9a6fa616de8dcd80ca6ecfabcaabcb8de5530cc81c7f9f18772424b7586a1d"
+      }
+    }
+  }
+}
