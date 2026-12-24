@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "versionCode": 1026,
+  "versionName": "0.1.26",
+  "minSdk": 29,
+  "notes": "• The interface is new: every page is redrawn, with a light, a dark or the system's theme, chosen in Settings.\n• Signing in no longer ends the app when the login page returns to it.\n• The app now finds its updates in this repository.",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.26/omi-capture.apk.enc",
+      "size": 46099769,
+      "sha256": "082a7f6085579413257036845099a86af4502273359acc6f7f062602fc0b6d1c",
+      "encryption": "ANDAPK1",
+      "apk": {
+        "size": 46099041,
+        "sha256": "b804e4229bd8784932b37bce04e57ac544b04b9beb5cc79d2cae9d00d32e414f"
+      }
+    }
+  }
+}
