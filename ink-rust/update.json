@@ -1,40 +1,40 @@
 {
   "schema": 1,
-  "versionCode": 400,
-  "versionName": "0.4.0",
+  "versionCode": 500,
+  "versionName": "0.5.0",
   "minSdk": 29,
-  "notes": "• The bass rolls hold a note that tears into a rattle and stops dead.\n• The alien voice speaks in heavy, overdriven notes that step down, and it is louder.",
+  "notes": "• The bass rolls play three low notes that wobble slower and slower and stop dead.\n• More of the alien phrases keep the intervals of the film.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.4.0/ink-rust-arm64-v8a.apk.enc",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.5.0/ink-rust-arm64-v8a.apk.enc",
       "size": 9868369,
-      "sha256": "2b090e49db63362a72a67198a3e29b0d26265d92100e43de5163b10be72e24cf",
+      "sha256": "0e47f059ac25b7b5cc5971bbebb51cbe2b2f45bf45baff0037aa7b808a8dbaed",
       "encryption": "ANDAPK1",
       "apk": {
         "size": 9868185,
-        "sha256": "67b53f437afdb4abb8bb31414e4cd0e6108afae6bacda8670af2423ce3713159"
+        "sha256": "431f49eabf36b9d0060a8711e7cdafacf1de07c8b1a85504c8aec41b1d703092"
       },
       "patches": {
         "base": "apk",
         "size": 9868185,
-        "sha256": "67b53f437afdb4abb8bb31414e4cd0e6108afae6bacda8670af2423ce3713159",
+        "sha256": "431f49eabf36b9d0060a8711e7cdafacf1de07c8b1a85504c8aec41b1d703092",
         "from": {
-          "100": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.4.0/ink-rust-arm64-v8a-from-100.patch.enc",
-            "size": 9638889,
-            "sha256": "e8d7935cb756bfb42990dac3300971408c2eaaeeb7b2abb8c9f967ed1e157ef7",
-            "encryption": "ANDAPK1"
-          },
           "200": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.4.0/ink-rust-arm64-v8a-from-200.patch.enc",
-            "size": 9597390,
-            "sha256": "77808d78f1615487de8df16ec160a2c0b32bce6852289cf0c7c4fa47ea9489de",
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.5.0/ink-rust-arm64-v8a-from-200.patch.enc",
+            "size": 9585064,
+            "sha256": "c18af42f1a9f5cf3b94c86988ee2aea7ef4596946306408bd5de9f192e246359",
             "encryption": "ANDAPK1"
           },
           "300": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.4.0/ink-rust-arm64-v8a-from-300.patch.enc",
-            "size": 9499959,
-            "sha256": "fd02866d438cfd3f76703c7f8575aa5964c818a9bf5325371df6dd9313cf621b",
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.5.0/ink-rust-arm64-v8a-from-300.patch.enc",
+            "size": 9559925,
+            "sha256": "900314f4691bf3b25bc3d19df184be8657dbb67966ef99c0437872f244469648",
+            "encryption": "ANDAPK1"
+          },
+          "400": {
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.5.0/ink-rust-arm64-v8a-from-400.patch.enc",
+            "size": 9573404,
+            "sha256": "e3926c84e86d8e5be663fbe263f65c0b45116c658624cba7b8790dd44860bd67",
             "encryption": "ANDAPK1"
           }
         }
