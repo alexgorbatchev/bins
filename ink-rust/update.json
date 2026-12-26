@@ -1,28 +1,34 @@
 {
   "schema": 1,
-  "versionCode": 200,
-  "versionName": "0.2.0",
+  "versionCode": 300,
+  "versionName": "0.3.0",
   "minSdk": 29,
-  "notes": "• The painting takes about half the work per frame, so it runs smoother and warms the phone less. It moves at up to 60 frames a second, and at the display's full rate while you touch it.\n• The app opens about a second sooner.\n• Copy link works again.\n• Back closes the panel first, then leaves the app.\n• The sound comes back after headphones or speakers change, and the picture after the graphics driver restarts.",
+  "notes": "• A new button checks for updates at any time. A red dot marks a version you put off.\n• The buttons for full screen and the effect glossary are gone.\n• The download is a third of its former size.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.2.0/ink-rust-arm64-v8a.apk.enc",
-      "size": 28356173,
-      "sha256": "9d7c308d40b8d1446c794afa602c6f296e1674187aeeabd3901797f85012552e",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.3.0/ink-rust-arm64-v8a.apk.enc",
+      "size": 9868369,
+      "sha256": "3efdb3a6c02ae4d64e388571186a09a11c7e3be4657d806d1bc2a0836a9a74cb",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 28355701,
-        "sha256": "a9cae836484bc9906c5a305a532ff99dc5d9a517f99d470c030d977b5558d636"
+        "size": 9868185,
+        "sha256": "dda31d28606e2aa88d200f8395f0407719b432aae6355b99ff1873bece7e591f"
       },
       "patches": {
         "base": "apk",
-        "size": 28355701,
-        "sha256": "a9cae836484bc9906c5a305a532ff99dc5d9a517f99d470c030d977b5558d636",
+        "size": 9868185,
+        "sha256": "dda31d28606e2aa88d200f8395f0407719b432aae6355b99ff1873bece7e591f",
         "from": {
           "100": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.2.0/ink-rust-arm64-v8a-from-100.patch.enc",
-            "size": 9658218,
-            "sha256": "3277030df2f4cb58d9099b8a36fba038e845b10954f8d7be2ce598c4e212c253",
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.3.0/ink-rust-arm64-v8a-from-100.patch.enc",
+            "size": 9636025,
+            "sha256": "1b5418d82773fbc0c916002b117a20dac61f3e898abcd15655df2ea63593a3f0",
+            "encryption": "ANDAPK1"
+          },
+          "200": {
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.3.0/ink-rust-arm64-v8a-from-200.patch.enc",
+            "size": 9579216,
+            "sha256": "bf1d7268eb8132f9a70941320cf4445c4cf180fd8f2347c38033b2c9554def13",
             "encryption": "ANDAPK1"
           }
         }
