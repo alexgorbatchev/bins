@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "versionCode": 100,
+  "versionName": "0.1.0",
+  "minSdk": 29,
+  "notes": "• Ink Wall on Android: ink paints itself on paper in three dimensions, with sound.\n• Touch the wall to scratch it or launch your own strokes, and tilt the phone to look around.\n• The effect glossary is built in, with an example of every effect.",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.1.0/ink-rust-arm64-v8a.apk.enc",
+      "size": 28286525,
+      "sha256": "9a55f9194f67353ab6a275b4b29fa570f18867fcb9ce2e6da1a83bec55dd9faf",
+      "encryption": "ANDAPK1",
+      "apk": {
+        "size": 28286069,
+        "sha256": "ff48aa6f453d55b3c2abc8f9d6ad171818c689becf9c9a6e52d115aa50408ac1"
+      }
+    }
+  }
+}
