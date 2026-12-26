@@ -1,18 +1,31 @@
 {
   "schema": 1,
-  "versionCode": 100,
-  "versionName": "0.1.0",
+  "versionCode": 200,
+  "versionName": "0.2.0",
   "minSdk": 29,
-  "notes": "• Ink Wall on Android: ink paints itself on paper in three dimensions, with sound.\n• Touch the wall to scratch it or launch your own strokes, and tilt the phone to look around.\n• The effect glossary is built in, with an example of every effect.",
+  "notes": "• The painting takes about half the work per frame, so it runs smoother and warms the phone less. It moves at up to 60 frames a second, and at the display's full rate while you touch it.\n• The app opens about a second sooner.\n• Copy link works again.\n• Back closes the panel first, then leaves the app.\n• The sound comes back after headphones or speakers change, and the picture after the graphics driver restarts.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.1.0/ink-rust-arm64-v8a.apk.enc",
-      "size": 28286525,
-      "sha256": "9a55f9194f67353ab6a275b4b29fa570f18867fcb9ce2e6da1a83bec55dd9faf",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.2.0/ink-rust-arm64-v8a.apk.enc",
+      "size": 28356173,
+      "sha256": "9d7c308d40b8d1446c794afa602c6f296e1674187aeeabd3901797f85012552e",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 28286069,
-        "sha256": "ff48aa6f453d55b3c2abc8f9d6ad171818c689becf9c9a6e52d115aa50408ac1"
+        "size": 28355701,
+        "sha256": "a9cae836484bc9906c5a305a532ff99dc5d9a517f99d470c030d977b5558d636"
+      },
+      "patches": {
+        "base": "apk",
+        "size": 28355701,
+        "sha256": "a9cae836484bc9906c5a305a532ff99dc5d9a517f99d470c030d977b5558d636",
+        "from": {
+          "100": {
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.2.0/ink-rust-arm64-v8a-from-100.patch.enc",
+            "size": 9658218,
+            "sha256": "3277030df2f4cb58d9099b8a36fba038e845b10954f8d7be2ce598c4e212c253",
+            "encryption": "ANDAPK1"
+          }
+        }
       }
     }
   }
