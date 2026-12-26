@@ -1,40 +1,40 @@
 {
   "schema": 1,
-  "versionCode": 600,
-  "versionName": "0.6.0",
+  "versionCode": 700,
+  "versionName": "0.7.0",
   "minSdk": 29,
-  "notes": "• Rebuilt the alien voice as a warm four-note Oberheim-style analog brass horn motif modeled on \"The Alien\" from *Annihilation*, with diffused cavernous hall reverb.\n• Rebuilt bass rolls at 24 kHz as deep cavernous analog bass horns covering brooding wobbling swells, slowing helicopter stutters into a low brass slam, and three-note descending horns.",
+  "notes": "• Added the stereo-spinning lighthouse resonance from *Annihilation* (\"The Alien\") into the background hum.\n• Rebuilt bass rolls as subterranean groans, liquid-bubbling resonant filter flutters, and slowing cascades into a low sub-bass drop.\n• Rebuilt alien speech as guttural formant-swept alien vocal syllables with deep sub-throat chest drops and a ghostly metallic shimmer.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.6.0/ink-rust-arm64-v8a.apk.enc",
-      "size": 9864273,
-      "sha256": "10131d4859e5005c8a70816b930e0cd61b014d2ea49dbaf7aaaabb56670bed47",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.7.0/ink-rust-arm64-v8a.apk.enc",
+      "size": 9884753,
+      "sha256": "dd7d6f3323e47488e8a77ca6c7c2e1079bfaf8b94414056306da6de64baed58c",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 9864089,
-        "sha256": "bf2485ce55432e2fd5e8541e4ab9ca0f39c1995b22c98794bb1a858575b6fe5f"
+        "size": 9884569,
+        "sha256": "f53dfa1e6a7d34dabab6c1b0978907e4e914f46c032e0e78910cc007e81322ea"
       },
       "patches": {
         "base": "apk",
-        "size": 9864089,
-        "sha256": "bf2485ce55432e2fd5e8541e4ab9ca0f39c1995b22c98794bb1a858575b6fe5f",
+        "size": 9884569,
+        "sha256": "f53dfa1e6a7d34dabab6c1b0978907e4e914f46c032e0e78910cc007e81322ea",
         "from": {
-          "400": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.6.0/ink-rust-arm64-v8a-from-400.patch.enc",
-            "size": 9578683,
-            "sha256": "ac9885845883c51e48d84bde24ec2e03b7a69f9e5d62d3342db32db64a91fbb5",
-            "encryption": "ANDAPK1"
-          },
           "500": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.6.0/ink-rust-arm64-v8a-from-500.patch.enc",
-            "size": 9591760,
-            "sha256": "4de3dd7f297782b2641e6e93fff51c95b2b751d45f0816ae4e3648e97069654a",
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.7.0/ink-rust-arm64-v8a-from-500.patch.enc",
+            "size": 9585888,
+            "sha256": "d534485b51312400c0c8d2572886618dc8b6bf8cf4d697ad8dbb8b02b939b71d",
             "encryption": "ANDAPK1"
           },
           "501": {
-            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.6.0/ink-rust-arm64-v8a-from-501.patch.enc",
-            "size": 9581705,
-            "sha256": "c2de443b0eb64e2f8bc1395ae0f1177f7cebcd1ec25b75585482bdad993567e6",
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.7.0/ink-rust-arm64-v8a-from-501.patch.enc",
+            "size": 9584413,
+            "sha256": "574e67ac0d10af5dd046cff853c4daa1e3b52490c27cd803f61085494135d4c7",
+            "encryption": "ANDAPK1"
+          },
+          "600": {
+            "url": "https://github.com/alexgorbatchev/bins/releases/download/ink-rust-v0.7.0/ink-rust-arm64-v8a-from-600.patch.enc",
+            "size": 9599127,
+            "sha256": "efaeb2eb981dd8106658a99417629b4f7fd2161cf13926eb3ac69715f10d07c9",
             "encryption": "ANDAPK1"
           }
         }
