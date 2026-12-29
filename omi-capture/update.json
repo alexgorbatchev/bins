@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1031,
-  "versionName": "0.1.31",
+  "versionCode": 1032,
+  "versionName": "0.1.32",
   "minSdk": 29,
-  "notes": "• Bookmark completed incoming and outgoing calls, including calls from unsaved or withheld numbers.\n• Show “Call (unknown contact)” when a contact name is unavailable. Phone numbers stay on the device.",
+  "notes": "• Adopts the Pendant Beacon theme across dark (slate-indigo with electric cyan accents) and light (ceramic with cobalt accents) modes.\n• Adds six state-reactive Homie character portraits (connected, live/syncing, standby, searching/pairing, party mode, and alert) with cartoon squash-and-stretch transition animations, expanding halo bursts, and ambient beacon motion.\n• Turns the Audio Path into a connected vertical signal-chain rail inside elevated instrument panels and replaces middle-dot separators with structured telemetry chips and status badges across the app.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.31/omi-capture.apk.enc",
-      "size": 47144396,
-      "sha256": "13f0f2add1c6d88f436aec6c3f1133481de05319852611d122c5880031a759b7",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.32/omi-capture.apk.enc",
+      "size": 49954300,
+      "sha256": "3c28bba8a64abb104948237620811ae36d337b36b69a131e6df0b61f12da7064",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 47143652,
-        "sha256": "a1b893a76a04a5d821131a29a2ad41d525a63e20198e2066b3f273a603ee7e30"
+        "size": 49953508,
+        "sha256": "70297c35cb57201b12595d869f6cbc7712d31ac4d6b6fee97f47208aff705413"
       }
     }
   }
