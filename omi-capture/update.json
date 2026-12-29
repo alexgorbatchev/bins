@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1029,
-  "versionName": "0.1.29",
+  "versionCode": 1030,
+  "versionName": "0.1.30",
   "minSdk": 29,
-  "notes": "• Switches the app interface to Maple Mono Normal NL across all screens, dialogs, and controls.\n• Aligns Schedule table buttons, top app bar spacing, dialog margins, LED filter chip wrapping at large font sizes, and disabled primary button contrast for the monospace typeface.",
+  "notes": "• Removes the redundant \"App updates\" label from Settings; when idle, \"Check for updates\" now sits directly under Version.\n• Promotes active update status messages directly to the update row headline.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.29/omi-capture.apk.enc",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.30/omi-capture.apk.enc",
       "size": 47144396,
-      "sha256": "a0e80947960a5ac49c37037c12e72abdd3e400719f8de79240f691d03dcbd468",
+      "sha256": "7c30e4931d09caeba26d18eef078fe24c66ca05be5d7c99b9056141ff81ef590",
       "encryption": "ANDAPK1",
       "apk": {
         "size": 47143652,
-        "sha256": "a32da22fa37efd28791ee0bd3876f18ed90074f10fc89ce6f9c6c8a6762ff3f5"
+        "sha256": "5be626975757bdb061c4fd32e2955ede1ba75a4669d9089b986707dde5af5d6e"
       }
     }
   }
