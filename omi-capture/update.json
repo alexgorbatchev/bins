@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1033,
-  "versionName": "0.1.33",
+  "versionCode": 1034,
+  "versionName": "0.1.34",
   "minSdk": 29,
-  "notes": "• Fixes a blank dark screen when reopening the app after its activity finishes while the capture service keeps the process running.\n• Closes the departing UI window cleanly on activity finish so redraw synchronization completes immediately and the previous window does not leak.",
+  "notes": "Record approximate phone locations while capturing so conversations can be found on the map. Allow precise location all the time to include future recordings.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.33/omi-capture.apk.enc",
-      "size": 49958396,
-      "sha256": "fa71ba59e896c4c0af6ba18fef7c5620149a427dce87e9786da7f8cf100d7787",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.34/omi-capture.apk.enc",
+      "size": 49925628,
+      "sha256": "fce31a80ab8e970e47afb8e808c57c7f4f2fec1f2d92070ef6a35c91929628d6",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 49957604,
-        "sha256": "627846d3b14df62576df0e91372bc5574789cf797a785e4759c472a7881c737e"
+        "size": 49924836,
+        "sha256": "f707b5d401f28e64375ffda17fa493eaa438305bf384d57da62f93bc08c689a1"
       }
     }
   }
