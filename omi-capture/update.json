@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1027,
-  "versionName": "0.1.27",
+  "versionCode": 1028,
+  "versionName": "0.1.28",
   "minSdk": 29,
-  "notes": "• App updates in Settings now lists what a new version changes, before you install it.",
+  "notes": "• Pins a permanent, non-dismissable notification when the app has no server URL or Pocket ID configuration, or when another fatal capture or upload error stops recording or delivery.\n• Re-posts the fatal error notification silently if swiped away on Android 14+, and clears it automatically once every active fatal error is resolved.\n• Clears sign-in upload errors immediately after signing back in, even when uploads wait for Wi-Fi.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.27/omi-capture.apk.enc",
-      "size": 46112057,
-      "sha256": "ca8ba31a7883367308037b549b48834db905fc8ad835a040e50cf63b023c6f7f",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.28/omi-capture.apk.enc",
+      "size": 46173644,
+      "sha256": "e1600a4a6a2357d9ee4b811403216a52c6df521b3433360d07089bc222624ee1",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 46111329,
-        "sha256": "4712030530ecd0f09e50809cdd88bce92908c5c3108068bad814c262fe9be802"
+        "size": 46172900,
+        "sha256": "b646a9f0a9ad82eecc3109a81f47b625f7cb3138b948d4072b6bb9443ad10ffb"
       }
     }
   }
