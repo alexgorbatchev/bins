@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1032,
-  "versionName": "0.1.32",
+  "versionCode": 1033,
+  "versionName": "0.1.33",
   "minSdk": 29,
-  "notes": "• Adopts the Pendant Beacon theme across dark (slate-indigo with electric cyan accents) and light (ceramic with cobalt accents) modes.\n• Adds six state-reactive Homie character portraits (connected, live/syncing, standby, searching/pairing, party mode, and alert) with cartoon squash-and-stretch transition animations, expanding halo bursts, and ambient beacon motion.\n• Turns the Audio Path into a connected vertical signal-chain rail inside elevated instrument panels and replaces middle-dot separators with structured telemetry chips and status badges across the app.",
+  "notes": "• Fixes a blank dark screen when reopening the app after its activity finishes while the capture service keeps the process running.\n• Closes the departing UI window cleanly on activity finish so redraw synchronization completes immediately and the previous window does not leak.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.32/omi-capture.apk.enc",
-      "size": 49954300,
-      "sha256": "3c28bba8a64abb104948237620811ae36d337b36b69a131e6df0b61f12da7064",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.33/omi-capture.apk.enc",
+      "size": 49958396,
+      "sha256": "fa71ba59e896c4c0af6ba18fef7c5620149a427dce87e9786da7f8cf100d7787",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 49953508,
-        "sha256": "70297c35cb57201b12595d869f6cbc7712d31ac4d6b6fee97f47208aff705413"
+        "size": 49957604,
+        "sha256": "627846d3b14df62576df0e91372bc5574789cf797a785e4759c472a7881c737e"
       }
     }
   }
