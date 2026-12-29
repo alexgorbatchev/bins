@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1028,
-  "versionName": "0.1.28",
+  "versionCode": 1029,
+  "versionName": "0.1.29",
   "minSdk": 29,
-  "notes": "• Pins a permanent, non-dismissable notification when the app has no server URL or Pocket ID configuration, or when another fatal capture or upload error stops recording or delivery.\n• Re-posts the fatal error notification silently if swiped away on Android 14+, and clears it automatically once every active fatal error is resolved.\n• Clears sign-in upload errors immediately after signing back in, even when uploads wait for Wi-Fi.",
+  "notes": "• Switches the app interface to Maple Mono Normal NL across all screens, dialogs, and controls.\n• Aligns Schedule table buttons, top app bar spacing, dialog margins, LED filter chip wrapping at large font sizes, and disabled primary button contrast for the monospace typeface.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.28/omi-capture.apk.enc",
-      "size": 46173644,
-      "sha256": "e1600a4a6a2357d9ee4b811403216a52c6df521b3433360d07089bc222624ee1",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.29/omi-capture.apk.enc",
+      "size": 47144396,
+      "sha256": "a0e80947960a5ac49c37037c12e72abdd3e400719f8de79240f691d03dcbd468",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 46172900,
-        "sha256": "b646a9f0a9ad82eecc3109a81f47b625f7cb3138b948d4072b6bb9443ad10ffb"
+        "size": 47143652,
+        "sha256": "a32da22fa37efd28791ee0bd3876f18ed90074f10fc89ce6f9c6c8a6762ff3f5"
       }
     }
   }
