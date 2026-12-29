@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1034,
-  "versionName": "0.1.34",
+  "versionCode": 1035,
+  "versionName": "0.1.35",
   "minSdk": 29,
-  "notes": "Record approximate phone locations while capturing so conversations can be found on the map. Allow precise location all the time to include future recordings.",
+  "notes": "Extend the status header tint across the full card with clean rounded corners and add crisp z-level elevation shadows across panels, status headers, controls, and dialogs.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.34/omi-capture.apk.enc",
-      "size": 49925628,
-      "sha256": "fce31a80ab8e970e47afb8e808c57c7f4f2fec1f2d92070ef6a35c91929628d6",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.35/omi-capture.apk.enc",
+      "size": 49966588,
+      "sha256": "fefe68d27e7e7c5286dcd6ae1a88bd6f9a6208f92d5376424422745283579434",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 49924836,
-        "sha256": "f707b5d401f28e64375ffda17fa493eaa438305bf384d57da62f93bc08c689a1"
+        "size": 49965796,
+        "sha256": "4951325e6ff16792cd03452066e3471be265e1d73f9237e1b2c7660800ec2b07"
       }
     }
   }
