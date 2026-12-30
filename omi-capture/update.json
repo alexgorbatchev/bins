@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1037,
-  "versionName": "0.1.37",
+  "versionCode": 1038,
+  "versionName": "0.1.38",
   "minSdk": 29,
-  "notes": "The notification shows when the next sync is due again right after an update or a restart, instead of \"Starting capture\".",
+  "notes": "• Settings has a Location interval: choose how often the phone records its location, from 1 to 60 minutes.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.37/omi-capture.apk.enc",
-      "size": 49966588,
-      "sha256": "dc24daf9a9a17f53fba564ca926547ea8667a12c5820427be8e7db71b16f3901",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.38/omi-capture.apk.enc",
+      "size": 49995260,
+      "sha256": "f0a3f0bd3792001b066103c298252232c6489de81d98ec5614a914c97cdc0edc",
       "encryption": "ANDAPK1",
       "apk": {
-        "size": 49965796,
-        "sha256": "095a1bab431d1649997abed342d0193d705ec24e08cd0b190221b590486cd826"
+        "size": 49994468,
+        "sha256": "e3239f35c2193a6402032e16b1d77f8e5544c3eacc53b93c6ea3e8e48d2f05ca"
       }
     }
   }
