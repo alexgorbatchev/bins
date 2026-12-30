@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1035,
-  "versionName": "0.1.35",
+  "versionCode": 1036,
+  "versionName": "0.1.36",
   "minSdk": 29,
-  "notes": "Extend the status header tint across the full card with clean rounded corners and add crisp z-level elevation shadows across panels, status headers, controls, and dialogs.",
+  "notes": "What you dictate into the phone, with the keyboard's voice typing or an assistant, is labelled \"Voice typing\" in the transcript, dimmed, and no longer turned into memories.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.35/omi-capture.apk.enc",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.36/omi-capture.apk.enc",
       "size": 49966588,
-      "sha256": "fefe68d27e7e7c5286dcd6ae1a88bd6f9a6208f92d5376424422745283579434",
+      "sha256": "09bc5aaaf4a0ef3bd53716ef36d855d0376677e4e6d98690c19bd174db52e59e",
       "encryption": "ANDAPK1",
       "apk": {
         "size": 49965796,
-        "sha256": "4951325e6ff16792cd03452066e3471be265e1d73f9237e1b2c7660800ec2b07"
+        "sha256": "8bd062c6b9122ce67ca5edb358ea5e6815f31496e4f835bfbf0e19d38c6d274c"
       }
     }
   }
