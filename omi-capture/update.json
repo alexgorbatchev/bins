@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1036,
-  "versionName": "0.1.36",
+  "versionCode": 1037,
+  "versionName": "0.1.37",
   "minSdk": 29,
-  "notes": "What you dictate into the phone, with the keyboard's voice typing or an assistant, is labelled \"Voice typing\" in the transcript, dimmed, and no longer turned into memories.",
+  "notes": "The notification shows when the next sync is due again right after an update or a restart, instead of \"Starting capture\".",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.36/omi-capture.apk.enc",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.37/omi-capture.apk.enc",
       "size": 49966588,
-      "sha256": "09bc5aaaf4a0ef3bd53716ef36d855d0376677e4e6d98690c19bd174db52e59e",
+      "sha256": "dc24daf9a9a17f53fba564ca926547ea8667a12c5820427be8e7db71b16f3901",
       "encryption": "ANDAPK1",
       "apk": {
         "size": 49965796,
-        "sha256": "8bd062c6b9122ce67ca5edb358ea5e6815f31496e4f835bfbf0e19d38c6d274c"
+        "sha256": "095a1bab431d1649997abed342d0193d705ec24e08cd0b190221b590486cd826"
       }
     }
   }
