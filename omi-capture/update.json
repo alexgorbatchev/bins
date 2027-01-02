@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 1038,
-  "versionName": "0.1.38",
+  "versionCode": 1039,
+  "versionName": "0.1.39",
   "minSdk": 29,
-  "notes": "• Settings has a Location interval: choose how often the phone records its location, from 1 to 60 minutes.",
+  "notes": "• During a pendant sync, Status shows the current transfer and hides the earlier sync failure and its retry button.\n• The pendant storage warning explains that its forecast assumes the fastest recording rate and gives the earliest possible overwrite time. A fresh low storage reading clears it.\n• A location fix from Wi-Fi can match a saved place when the phone is within its radius.",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.38/omi-capture.apk.enc",
+      "url": "https://github.com/alexgorbatchev/bins/releases/download/omi-capture-v0.1.39/omi-capture.apk.enc",
       "size": 49995260,
-      "sha256": "f0a3f0bd3792001b066103c298252232c6489de81d98ec5614a914c97cdc0edc",
+      "sha256": "2f69314ca705b32728c1466a25ee990d66d2d4d15829eb17af99fd975698ce18",
       "encryption": "ANDAPK1",
       "apk": {
         "size": 49994468,
-        "sha256": "e3239f35c2193a6402032e16b1d77f8e5544c3eacc53b93c6ea3e8e48d2f05ca"
+        "sha256": "4e68cccc436f64c68127f463599328b77bea863f2dfe0e9e41b6651e8ddbcfc6"
       }
     }
   }
